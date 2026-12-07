@@ -24,10 +24,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kayne-lee/hackai-queens"><img src="./assets/highlight-creatorcircle.svg" width="49%" alt="Highlight 03: Live at creatorcircle.space. Creator Circle: 7 agents turn a creator's TikTok followers into warm intros and pitches to local brands. github.com/kayne-lee/hackai-queens" /></a>
-</p>
-
-<p align="center">
   <a href="https://linkedin.com/in/kaynelee"><img src="./assets/connect-linkedin.svg" width="32.5%" alt="LinkedIn: in/kaynelee" /></a>
   <a href="https://kayneleev2.vercel.app"><img src="./assets/connect-portfolio.svg" width="32.5%" alt="Portfolio: kayneleev2.vercel.app" /></a>
   <a href="mailto:kayne.lee2@outlook.com"><img src="./assets/connect-email.svg" width="32.5%" alt="Email: kayne.lee2@outlook.com" /></a>
