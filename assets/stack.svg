@@ -48,13 +48,13 @@
   <g class="up" style="animation-delay:0.54s">
     <text x="56" y="188" class="mono mute" font-size="10.5">03</text>
     <text x="86" y="188" class="mono cap">BACKEND</text>
-    <text x="196" y="188.5" class="ink2" font-size="15.5">FastAPI · Django · Node.js</text>
+    <text x="196" y="188.5" class="ink2" font-size="15.5">FastAPI · Django · Node.js · tRPC · Bun</text>
     <path d="M56 202.5 H612" class="hair"/>
   </g>
   <g class="up" style="animation-delay:0.66s">
     <text x="56" y="226" class="mono mute" font-size="10.5">04</text>
     <text x="86" y="226" class="mono cap">DATABASES</text>
-    <text x="196" y="226.5" class="ink2" font-size="15.5">PostgreSQL · MongoDB · Supabase</text>
+    <text x="196" y="226.5" class="ink2" font-size="15.5">PostgreSQL · MongoDB · Supabase · Prisma</text>
     <path d="M56 240.5 H612" class="hair"/>
   </g>
   <g class="up" style="animation-delay:0.78s">
