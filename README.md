@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://kayneleev2.vercel.app">
-    <img src="./assets/hero.svg" width="100%" alt="Kayne Lee — Computer Engineering @ Queen's University (Grad: June 2027). Prev SWE @ Microsoft & IBM." />
+    <img src="./assets/intro.svg" width="100%" alt="Kayne Lee — Computer Engineering @ Queen's University (Grad: June 2027). Prev SWE @ Microsoft & IBM." />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="Experience: Microsoft, IBM, AdvisorScore, SafetyPower, STraffic America. Projects: Offbeat, Creator Circle, NumerAI Model, Nucleus. Tech stack: Python, TypeScript, Rust, React, Next.js, FastAPI, Django, PostgreSQL, LangGraph, MCP, PyTorch, AWS, Azure, Docker, Kubernetes. Education: BASc Computer Engineering, Queen's University." />
+  <img src="./assets/body.svg" width="100%" alt="Experience: Microsoft, IBM, AdvisorScore, SafetyPower, STraffic America. Projects: Offbeat, Creator Circle, NumerAI Model, Nucleus. Tech stack: Python, TypeScript, Rust, React, Next.js, FastAPI, Django, PostgreSQL, LangGraph, MCP, PyTorch, AWS, Azure, Docker, Kubernetes. Education: BASc Computer Engineering, Queen's University." />
 </p>
 
 <p align="center">
