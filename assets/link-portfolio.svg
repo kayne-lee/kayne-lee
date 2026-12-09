@@ -1,0 +1,24 @@
+<svg viewBox="0 0 432 48" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">
+  <style>
+    :root { --surface:#FFFFFF; --surface-2:#F3F3F5; --line:#E2E2E6; --ink-1:#111113; --ink-3:#77777E; }
+    @media (prefers-color-scheme: dark) {
+      :root { --surface:#17191D; --surface-2:#202328; --line:#2B2F37; --ink-1:#F6F7F9; --ink-3:#8B919E; }
+    }
+    .surface { fill: var(--surface); }
+    .surface-2 { fill: var(--surface-2); }
+    .ink-1 { fill: var(--ink-1); }
+    .ink-3 { fill: var(--ink-3); }
+    .line { stroke: var(--line); stroke-width: 1; }
+    .arrow { stroke: var(--ink-3); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  </style>
+  <defs><clipPath id="c"><rect x="0" y="0" width="432" height="48" rx="12"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="432" height="48" class="surface"/>
+    <rect x="0" y="0" width="88" height="48" class="surface-2"/>
+    <line x1="88" y1="0" x2="88" y2="48" class="line"/>
+  </g>
+  <rect x="0.5" y="0.5" width="431" height="47" rx="11.5" class="line" fill="none"/>
+  <text x="14" y="28.5" class="ink-3" font-size="13">https://</text>
+  <text x="104" y="28.5" class="ink-1" font-size="13">kayneleev2.vercel.app</text>
+  <path d="M404 28.5 L413 19.5 M406 19.5 H413 V26.5" class="arrow"/>
+</svg>
