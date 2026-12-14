@@ -129,7 +129,7 @@
       <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
         <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#061018" flood-opacity="0.38"/>
       </filter>
-      <clipPath id="canvas"><rect width="432" height="48" rx="26"/></clipPath>
+      <clipPath id="canvas"><rect width="432" height="48" rx="12"/></clipPath>
     </defs>
   <g clip-path="url(#canvas)">
     <rect width="432" height="48" fill="url(#bg)"/>

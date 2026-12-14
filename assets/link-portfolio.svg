@@ -129,14 +129,14 @@
       <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
         <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#061018" flood-opacity="0.38"/>
       </filter>
-      <clipPath id="canvas"><rect width="432" height="48" rx="26"/></clipPath>
+      <clipPath id="canvas"><rect width="432" height="48" rx="12"/></clipPath>
     </defs>
   <g clip-path="url(#canvas)">
     <rect width="432" height="48" fill="url(#bg)"/>
     <rect width="432" height="48" filter="url(#noise)" opacity="0.07"/>
     <rect width="432" height="48" class="glass"/>
     <line x1="12" y1="1" x2="420" y2="1" class="glass-highlight" stroke-linecap="round"/>
-    <text x="16" y="29" font-size="13" class="mono"><tspan class="ink-3">https://</tspan><tspan class="ink-1">kayneleev2.vercel.app</tspan></text>
+    <text x="16" y="29" font-size="13" class="mono"><tspan class="ink-3">https://</tspan><tspan class="ink-1">kaynelee.vercel.app</tspan></text>
     <path d="M404 28.5 L413 19.5 M406 19.5 H413 V26.5" class="arrow"/>
   </g>
   <rect x="0.5" y="0.5" width="431" height="47" rx="11.5" class="canvas-line"/>
