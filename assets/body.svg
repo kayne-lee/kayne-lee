@@ -1,33 +1,100 @@
-<svg viewBox="0 0 880 1148" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<svg viewBox="0 0 880 3569" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','SF Pro Display','Helvetica Neue',sans-serif">
   <style>
     :root {
-      --surface: #FFFFFF;
-      --surface-2: #F3F3F5;
-      --line: #E2E2E6;
-      --ink-1: #111113;
-      --ink-2: #4A4A4F;
-      --ink-3: #77777E;
+      color-scheme: light;
+      --wall-1: #2a3c48;
+      --wall-2: #364955;
+      --wall-3: #4b4f4d;
+      --wall-4: #5e574b;
+      --glass: rgba(255,255,255,0.6);
+      --glass-strong: rgba(255,255,255,0.74);
+      --glass-border: rgba(255,255,255,0.68);
+      --glass-highlight: rgba(255,255,255,0.5);
+      --ink-1: #151a23;
+      --ink-2: #28303a;
+      --ink-3: #363f49;
+      --raw-1: #ffffff;
+      --raw-2: rgba(255,255,255,0.86);
+      --raw-3: rgba(255,255,255,0.64);
+      --accent: #006ce0;
+      --accent-text: #003d80;
+      --accent-on: #ffffff;
+      --chip: rgba(21,26,35,0.08);
+      --line-soft: rgba(21,26,35,0.12);
+      --hair: rgba(255,255,255,0.2);
+      --track: rgba(21,26,35,0.12);
+      --canvas-line: rgba(255,255,255,0.24);
+      --cat-language: #0059b8;
+      --cat-frontend: #0e7c71;
+      --cat-backend: #521dcd;
+      --cat-databases: #a55109;
+      --cat-agents: #a51da5;
+      --cat-infra: #19764a;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --surface: #16181D;
-        --surface-2: #202328;
-        --line: #2B2F37;
-        --ink-1: #F6F7F9;
-        --ink-2: #C8CBD0;
-        --ink-3: #8B919E;
+        color-scheme: dark;
+        --wall-1: #0d171f;
+        --wall-2: #14212a;
+        --wall-3: #20231f;
+        --wall-4: #2b271f;
+        --glass: rgba(22,28,36,0.58);
+        --glass-strong: rgba(25,32,42,0.74);
+        --glass-border: rgba(255,255,255,0.14);
+        --glass-highlight: rgba(255,255,255,0.08);
+        --ink-1: #f5f5f7;
+        --ink-2: #a1a1aa;
+        --ink-3: #8f8f99;
+        --raw-1: #ffffff;
+        --raw-2: rgba(255,255,255,0.86);
+        --raw-3: rgba(255,255,255,0.62);
+        --accent: #006ce0;
+        --accent-text: #66b0ff;
+        --accent-on: #ffffff;
+        --chip: rgba(255,255,255,0.1);
+        --line-soft: rgba(255,255,255,0.12);
+        --hair: rgba(255,255,255,0.14);
+        --track: rgba(255,255,255,0.12);
+        --canvas-line: rgba(255,255,255,0.16);
+        --cat-language: #66b0ff;
+        --cat-frontend: #3cddcd;
+        --cat-backend: #b394f9;
+        --cat-databases: #faa94c;
+        --cat-agents: #f075f0;
+        --cat-infra: #47d191;
       }
     }
-
-    .surface { fill: var(--surface); }
-    .surface-2 { fill: var(--surface-2); }
+    .w1 { stop-color: var(--wall-1); }
+    .w2 { stop-color: var(--wall-2); }
+    .w3 { stop-color: var(--wall-3); }
+    .w4 { stop-color: var(--wall-4); }
+    .raw-1 { fill: var(--raw-1); }
+    .raw-2 { fill: var(--raw-2); }
+    .raw-3 { fill: var(--raw-3); }
     .ink-1 { fill: var(--ink-1); }
     .ink-2 { fill: var(--ink-2); }
     .ink-3 { fill: var(--ink-3); }
-    .line { stroke: var(--line); stroke-width: 1; }
-    .arrow-ink { stroke: var(--ink-1); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
-    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
-
+    .accent-text { fill: var(--accent-text); }
+    .accent-fill { fill: var(--accent); }
+    .accent-on { fill: var(--accent-on); }
+    .glass { fill: var(--glass); stroke: var(--glass-border); stroke-width: 1; }
+    .glass-strong { fill: var(--glass-strong); stroke: var(--glass-border); stroke-width: 1; }
+    .chip { fill: var(--chip); }
+    .hair { stroke: var(--hair); stroke-width: 1; }
+    .line { stroke: var(--line-soft); stroke-width: 1; }
+    .track { fill: var(--track); }
+    .glass-highlight { stroke: var(--glass-highlight); stroke-width: 1; }
+    .canvas-line { stroke: var(--canvas-line); stroke-width: 1; }
+    .arrow { stroke: var(--ink-3); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .arrow-accent { stroke: var(--accent-text); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .arrow-raw { stroke: var(--raw-2); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .mono { font-family: ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace; }
+    .cat-language { fill: var(--cat-language); }
+    .cat-frontend { fill: var(--cat-frontend); }
+    .cat-backend { fill: var(--cat-backend); }
+    .cat-databases { fill: var(--cat-databases); }
+    .cat-agents { fill: var(--cat-agents); }
+    .cat-infra { fill: var(--cat-infra); }
     .rise {
       opacity: 0;
       transform: translateY(10px);
@@ -37,164 +104,299 @@
     .d2 { animation-delay: 0.14s; }
     .d3 { animation-delay: 0.23s; }
     .d4 { animation-delay: 0.32s; }
-    @keyframes rise {
-      to { opacity: 1; transform: none; }
-    }
-
+    .d5 { animation-delay: 0.41s; }
+    .d6 { animation-delay: 0.5s; }
+    @keyframes rise { to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) {
       .rise { animation: none; opacity: 1; transform: none; }
     }
   </style>
-
-  <!-- Section 1: Experience -->
-  <g class="rise d1">
-    <text x="0" y="38" class="ink-1" font-size="26" font-weight="400" letter-spacing="-0.8">Experience</text>
-    <text x="0" y="61" class="ink-3" font-size="13.5">Where I've worked, newest first.</text>
-
-    <!-- Row 1: Microsoft -->
-    <text x="0" y="100" class="ink-1" font-size="14.5" font-weight="500" letter-spacing="-0.2">Microsoft</text>
-    <text x="0" y="118" class="mono ink-3" font-size="11">May — Aug 2026 · Redmond</text>
-    <text x="256" y="100" class="ink-1" font-size="14" font-weight="500">Software Engineer Intern</text>
-    <text x="256" y="118" class="ink-2" font-size="13">Eval harnesses, Kusto incident-response agent &amp; 24M+ payment risk datasets.</text>
-
-    <!-- Row 2: IBM -->
-    <line x1="0" y1="136" x2="880" y2="136" class="line"/>
-    <text x="0" y="158" class="ink-1" font-size="14.5" font-weight="500" letter-spacing="-0.2">IBM</text>
-    <text x="0" y="176" class="mono ink-3" font-size="11">Sep 2025 — Apr 2026 · Markham</text>
-    <text x="256" y="158" class="ink-1" font-size="14" font-weight="500">Software Engineer Intern</text>
-    <text x="256" y="176" class="ink-2" font-size="13">Enterprise LangGraph + A2A agentic platform supporting 5,000+ internal users.</text>
-
-    <!-- Row 3: AdvisorScore -->
-    <line x1="0" y1="194" x2="880" y2="194" class="line"/>
-    <text x="0" y="216" class="ink-1" font-size="14.5" font-weight="500" letter-spacing="-0.2">AdvisorScore</text>
-    <text x="0" y="234" class="mono ink-3" font-size="11">Mar — Dec 2025</text>
-    <text x="256" y="216" class="ink-1" font-size="14" font-weight="500">Founding Engineer</text>
-    <text x="256" y="234" class="ink-2" font-size="13">Qdrant semantic retrieval layer &amp; automated AWS Lambda scoring pipelines.</text>
-
-    <!-- Row 4: SafetyPower -->
-    <line x1="0" y1="252" x2="880" y2="252" class="line"/>
-    <text x="0" y="274" class="ink-1" font-size="14.5" font-weight="500" letter-spacing="-0.2">SafetyPower</text>
-    <text x="0" y="292" class="mono ink-3" font-size="11">May — Aug 2025</text>
-    <text x="256" y="274" class="ink-1" font-size="14" font-weight="500">Software Engineer Intern</text>
-    <text x="256" y="292" class="ink-2" font-size="13">Django MVC system for 150+ projects &amp; internal LLM/RAG portal (200+ users).</text>
-
-    <!-- Row 5: STraffic America -->
-    <line x1="0" y1="310" x2="880" y2="310" class="line"/>
-    <text x="0" y="332" class="ink-1" font-size="14.5" font-weight="500" letter-spacing="-0.2">STraffic America</text>
-    <text x="0" y="350" class="mono ink-3" font-size="11">May — Aug 2024</text>
-    <text x="256" y="332" class="ink-1" font-size="14" font-weight="500">Software Engineer Intern</text>
-    <text x="256" y="350" class="ink-2" font-size="13">YOLOv10X vision ETL (97% accuracy on 300K+ images, $10M recovery pipeline).</text>
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0.25" y2="1">
+        <stop offset="0" class="w1"/>
+        <stop offset="0.55" class="w2"/>
+        <stop offset="0.84" class="w3"/>
+        <stop offset="1" class="w4"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="0.82" cy="0.08" r="0.75">
+        <stop offset="0" stop-color="#bcd9e8" stop-opacity="0.22"/>
+        <stop offset="1" stop-color="#bcd9e8" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="noise" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#061018" flood-opacity="0.38"/>
+      </filter>
+      <clipPath id="canvas"><rect width="880" height="3569" rx="26"/></clipPath>
+    </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="880" height="3569" fill="url(#bg)"/>
+    <rect width="880" height="3569" fill="url(#glow)"/>
+    <rect width="880" height="3569" filter="url(#noise)" opacity="0.075"/>
+<text x="44" y="74" class="raw-1" font-size="30" font-weight="600" letter-spacing="-1.2">Experience</text>
+<text x="44" y="98" class="raw-3" font-size="14">Where I've worked, newest first.</text>
+<g class="rise d1">
+<rect x="44.5" y="122.5" width="791" height="263" rx="20" class="glass" filter="url(#sh)"/>
+<line x1="68" y1="123.5" x2="812" y2="123.5" class="glass-highlight" stroke-linecap="round"/>
+<text x="68" y="161" class="ink-1" font-size="15" font-weight="600" letter-spacing="-0.3">Microsoft</text>
+<text x="68" y="179" class="mono ink-3" font-size="10">May — Aug 2026 · Redmond</text>
+<text x="268" y="161" class="ink-1" font-size="13.5" font-weight="500">Software Engineer Intern</text>
+<text x="268" y="179" class="ink-2" font-size="12.5">SHAP eval harness, Kusto incident-response agent &amp; 24M+ payment risk datasets.</text>
+<text x="68" y="209" class="ink-1" font-size="15" font-weight="600" letter-spacing="-0.3">IBM</text>
+<text x="68" y="227" class="mono ink-3" font-size="10">Sep 2025 — Apr 2026 · Markham</text>
+<text x="268" y="209" class="ink-1" font-size="13.5" font-weight="500">Software Engineer Intern</text>
+<text x="268" y="227" class="ink-2" font-size="12.5">LangGraph + A2A enterprise agent platform for 5,000+ users; cut critical errors 23%.</text>
+<line x1="68" y1="190" x2="812" y2="190" class="line"/>
+<text x="68" y="257" class="ink-1" font-size="15" font-weight="600" letter-spacing="-0.3">AdvisorScore</text>
+<text x="68" y="275" class="mono ink-3" font-size="10">Mar — Dec 2025</text>
+<text x="268" y="257" class="ink-1" font-size="13.5" font-weight="500">Founding Engineer</text>
+<text x="268" y="275" class="ink-2" font-size="12.5">Qdrant semantic retrieval &amp; AWS Lambda scoring pipelines; cut manual work 60%.</text>
+<line x1="68" y1="238" x2="812" y2="238" class="line"/>
+<text x="68" y="305" class="ink-1" font-size="15" font-weight="600" letter-spacing="-0.3">SafetyPower</text>
+<text x="68" y="323" class="mono ink-3" font-size="10">May — Aug 2025</text>
+<text x="268" y="305" class="ink-1" font-size="13.5" font-weight="500">Software Engineer Intern</text>
+<text x="268" y="323" class="ink-2" font-size="12.5">Django MVC system for 150+ projects &amp; internal LLM/RAG portal for 200+ employees.</text>
+<line x1="68" y1="286" x2="812" y2="286" class="line"/>
+<text x="68" y="353" class="ink-1" font-size="15" font-weight="600" letter-spacing="-0.3">STraffic America</text>
+<text x="68" y="371" class="mono ink-3" font-size="10">May — Aug 2024</text>
+<text x="268" y="353" class="ink-1" font-size="13.5" font-weight="500">Software Engineer Intern</text>
+<text x="268" y="371" class="ink-2" font-size="12.5">YOLOv10X vision ETL: 97% accuracy on 300K+ images, enabling a $10M recovery pipeline.</text>
+<line x1="68" y1="334" x2="812" y2="334" class="line"/>
+</g>
+<text x="44" y="456" class="raw-1" font-size="30" font-weight="600" letter-spacing="-1.2">Projects</text>
+<text x="44" y="480" class="raw-3" font-size="14">Things I've built and shipped.</text>
+<g class="rise d2">
+<rect x="44.5" y="504.5" width="791" height="141" rx="20" class="glass" filter="url(#sh)"/><line x1="68" y1="505.5" x2="812" y2="505.5" class="glass-highlight" stroke-linecap="round"/><text x="68" y="536" class="ink-1" font-size="18.5" font-weight="600" letter-spacing="-0.5">Tokamak: Every AI Coding Agent Limit in One Ring</text><rect x="768" y="524" width="44" height="20" rx="10" class="chip"/><text x="790" y="537.5" class="ink-2 mono" font-size="9.5" font-weight="500" text-anchor="middle">Live</text><text x="68" y="563" class="ink-2" font-size="12.8">Native macOS menu bar app showing remaining limits across Claude Code, Codex, Antigravity, Grok and OpenCode in one ring.</text><text x="68" y="581" class="ink-2" font-size="12.8">Read-only and account-free, reuses each CLI's saved login, and tracks 5-hour, weekly and monthly windows with reset times.</text><text x="68" y="606" class="mono ink-3" font-size="10.5">Swift · SwiftUI · macOS · Swift Testing · GitHub Actions</text><text x="68" y="630" class="accent-text" font-size="11.5" font-weight="500">tokamak-eight.vercel.app</text><path d="M216.52 629 L223.02 622.5 M218.02 622.5 H223.02 V627.5" class="arrow-accent"/><text x="241.52" y="630" class="ink-3" font-size="11.5" font-weight="500">Source</text><path d="M282.40000000000003 629 L288.90000000000003 622.5 M283.90000000000003 622.5 H288.90000000000003 V627.5" class="arrow"/>
+<rect x="44.5" y="662.5" width="387" height="133" rx="20" class="glass" filter="url(#sh)"/><line x1="64" y1="663.5" x2="412" y2="663.5" class="glass-highlight" stroke-linecap="round"/><text x="64" y="691" class="ink-1" font-size="15.5" font-weight="600" letter-spacing="-0.3">Offbeat</text><rect x="368" y="680" width="44" height="20" rx="10" class="chip"/><text x="390" y="693.5" class="ink-2 mono" font-size="9.5" font-weight="500" text-anchor="middle">Live</text><text x="64" y="714" class="ink-2" font-size="12.5">Local-first WHOOP 5.0 / MG companion over BLE.</text><text x="64" y="731" class="ink-2" font-size="12.5">On-device sleep, HRV &amp; recovery ML, React, MCP.</text><text x="64" y="755" class="mono ink-3" font-size="10.5">Python · BLE · SQLite · React · MCP · PyTorch</text><text x="64" y="778" class="accent-text" font-size="11.5" font-weight="500">getoffbeat.vercel.app</text><path d="M194.57999999999998 777 L201.07999999999998 770.5 M196.07999999999998 770.5 H201.07999999999998 V775.5" class="arrow-accent"/><text x="219.57999999999998" y="778" class="ink-3" font-size="11.5" font-weight="500">Source</text><path d="M260.46 777 L266.96 770.5 M261.96 770.5 H266.96 V775.5" class="arrow"/>
+<rect x="448.5" y="662.5" width="387" height="133" rx="20" class="glass" filter="url(#sh)"/><line x1="468" y1="663.5" x2="816" y2="663.5" class="glass-highlight" stroke-linecap="round"/><text x="468" y="691" class="ink-1" font-size="15.5" font-weight="600" letter-spacing="-0.3">Duet</text><rect x="772" y="680" width="44" height="20" rx="10" class="chip"/><text x="794" y="693.5" class="ink-2 mono" font-size="9.5" font-weight="500" text-anchor="middle">Live</text><text x="468" y="714" class="ink-2" font-size="12.5">Coding agent that joins your editor as a Yjs peer.</text><text x="468" y="731" class="ink-2" font-size="12.5">CRDT rebasing never overwrites your live edits.</text><text x="468" y="755" class="mono ink-3" font-size="10.5">TypeScript · Yjs · CRDT · CodeMirror · WebSockets</text><text x="468" y="778" class="accent-text" font-size="11.5" font-weight="500">duet-nine-mu.vercel.app</text><path d="M610.54 777 L617.04 770.5 M612.04 770.5 H617.04 V775.5" class="arrow-accent"/><text x="635.54" y="778" class="ink-3" font-size="11.5" font-weight="500">Source</text><path d="M676.42 777 L682.92 770.5 M677.92 770.5 H682.92 V775.5" class="arrow"/>
+<rect x="44.5" y="812.5" width="387" height="133" rx="20" class="glass" filter="url(#sh)"/><line x1="64" y1="813.5" x2="412" y2="813.5" class="glass-highlight" stroke-linecap="round"/><text x="64" y="841" class="ink-1" font-size="15.5" font-weight="600" letter-spacing="-0.3">Huddle</text><rect x="368" y="830" width="44" height="20" rx="10" class="chip"/><text x="390" y="843.5" class="ink-2 mono" font-size="9.5" font-weight="500" text-anchor="middle">Live</text><text x="64" y="864" class="ink-2" font-size="12.5">Multiplayer workspace for agent tasks: assign work,</text><text x="64" y="881" class="ink-2" font-size="12.5">watch runs stream live, steer mid-run, approve drafts.</text><text x="64" y="905" class="mono ink-3" font-size="10.5">Next.js · tRPC · Drizzle · Postgres · NextAuth</text><text x="64" y="928" class="accent-text" font-size="11.5" font-weight="500">site-chi-mocha-49.vercel.app</text><path d="M236.44 927 L242.94 920.5 M237.94 920.5 H242.94 V925.5" class="arrow-accent"/><text x="261.44" y="928" class="ink-3" font-size="11.5" font-weight="500">Source</text><path d="M302.32 927 L308.82 920.5 M303.82 920.5 H308.82 V925.5" class="arrow"/>
+<rect x="448.5" y="812.5" width="387" height="133" rx="20" class="glass" filter="url(#sh)"/><line x1="468" y1="813.5" x2="816" y2="813.5" class="glass-highlight" stroke-linecap="round"/><text x="468" y="841" class="ink-1" font-size="15.5" font-weight="600" letter-spacing="-0.3">Year in Notes</text><rect x="760" y="830" width="56" height="20" rx="10" class="chip"/><text x="788" y="843.5" class="ink-2 mono" font-size="9.5" font-weight="500" text-anchor="middle">Plugin</text><text x="468" y="864" class="ink-2" font-size="12.5">Obsidian plugin turning a year of notes into</text><text x="468" y="881" class="ink-2" font-size="12.5">shareable cards. Fully local, with no network calls.</text><text x="468" y="905" class="mono ink-3" font-size="10.5">TypeScript · Obsidian API · esbuild · Vitest</text><text x="468" y="928" class="accent-text" font-size="11.5" font-weight="500">github.com/kayne-lee/year-in-notes</text><path d="M676.3199999999999 927 L682.8199999999999 920.5 M677.8199999999999 920.5 H682.8199999999999 V925.5" class="arrow-accent"/>
+<rect x="44.5" y="962.5" width="791" height="141" rx="20" class="glass" filter="url(#sh)"/><line x1="68" y1="963.5" x2="812" y2="963.5" class="glass-highlight" stroke-linecap="round"/><text x="68" y="994" class="ink-1" font-size="18.5" font-weight="600" letter-spacing="-0.5">Creator Circle: Turn Your Circle Into Brand Deals</text><rect x="768" y="982" width="44" height="20" rx="10" class="chip"/><text x="790" y="995.5" class="ink-2 mono" font-size="9.5" font-weight="500" text-anchor="middle">Live</text><text x="68" y="1021" class="ink-2" font-size="12.8">Creators-only platform mapping 2,000+ local food spots and warm brand intros, with seven OpenCode agents drafting</text><text x="68" y="1039" class="ink-2" font-size="12.8">brand plans, tailored portfolios and tracked pitches. Intro ranking runs three-pass consensus.</text><text x="68" y="1064" class="mono ink-3" font-size="10.5">Next.js 15 · React 19 · tRPC · Prisma · SQLite · Bun · OpenCode SDK</text><text x="68" y="1088" class="accent-text" font-size="11.5" font-weight="500">creatorcircle.space</text><path d="M186.62 1087 L193.12 1080.5 M188.12 1080.5 H193.12 V1085.5" class="arrow-accent"/><text x="211.62" y="1088" class="ink-3" font-size="11.5" font-weight="500">Source</text><path d="M252.5 1087 L259 1080.5 M254 1080.5 H259 V1085.5" class="arrow"/>
+<text x="44" y="1150" class="raw-1" font-size="19" font-weight="600" letter-spacing="-0.6">More Projects</text>
+<rect x="44.5" y="1164.5" width="791" height="427" rx="20" class="glass" filter="url(#sh)"/>
+<line x1="66" y1="1165.5" x2="814" y2="1165.5" class="glass-highlight" stroke-linecap="round"/>
+<text x="66" y="1201" class="ink-1" font-size="12.2" font-weight="500">Proviso</text>
+<text x="222" y="1201" class="ink-2" font-size="11.5">Holds every write an AI agent makes to Postgres, Stripe, email &amp; SaaS APIs as one reviewable changeset.</text>
+<line x1="66" y1="1210" x2="814" y2="1210" class="line"/>
+<text x="66" y="1229" class="ink-1" font-size="12.2" font-weight="500">Toolsmith</text>
+<text x="222" y="1229" class="ink-2" font-size="11.5">Proxy that rewrites MCP tool descriptions and schemas from usage, scored on held-out tasks.</text>
+<line x1="66" y1="1238" x2="814" y2="1238" class="line"/>
+<text x="66" y="1257" class="ink-1" font-size="12.2" font-weight="500">SkillForge</text>
+<text x="222" y="1257" class="ink-2" font-size="11.5">Registry for agent skills with paired A/B evals, confidence intervals and Shapley attribution.</text>
+<line x1="66" y1="1266" x2="814" y2="1266" class="line"/>
+<text x="66" y="1285" class="ink-1" font-size="12.2" font-weight="500">Recall</text>
+<text x="222" y="1285" class="ink-2" font-size="11.5">Episodic &amp; semantic memory for LLM agents with contradiction resolution and decay-based forgetting.</text>
+<line x1="66" y1="1294" x2="814" y2="1294" class="line"/>
+<text x="66" y="1313" class="ink-1" font-size="12.2" font-weight="500">Coldreach</text>
+<text x="222" y="1313" class="ink-2" font-size="11.5">Finds recruiters and founders, drafts cold emails, and requires review before sending.</text>
+<line x1="66" y1="1322" x2="814" y2="1322" class="line"/>
+<text x="66" y="1341" class="ink-1" font-size="12.2" font-weight="500">Walkforward</text>
+<text x="222" y="1341" class="ink-2" font-size="11.5">Event-driven backtesting engine with purged K-fold validation, embargo and realistic costs.</text>
+<line x1="66" y1="1350" x2="814" y2="1350" class="line"/>
+<text x="66" y="1369" class="ink-1" font-size="12.2" font-weight="500">Reelearn</text>
+<text x="222" y="1369" class="ink-2" font-size="11.5">Narrated 9:16 explainer videos where each episode is one Python file, with 3D Manim visuals.</text>
+<line x1="66" y1="1378" x2="814" y2="1378" class="line"/>
+<text x="66" y="1397" class="ink-1" font-size="12.2" font-weight="500">Nucleus</text>
+<text x="222" y="1397" class="ink-2" font-size="11.5">Syllabus parser, weekly task view and grade tracker. React, Spring Boot, Node, Docker.</text>
+<line x1="66" y1="1406" x2="814" y2="1406" class="line"/>
+<text x="66" y="1425" class="ink-1" font-size="12.2" font-weight="500">Research</text>
+<text x="222" y="1425" class="ink-2" font-size="11.5">Four-stage Claude Code workflow to discover, learn, reproduce and rewrite research papers.</text>
+<line x1="66" y1="1434" x2="814" y2="1434" class="line"/>
+<text x="66" y="1453" class="ink-1" font-size="12.2" font-weight="500">Autonomous PiCar</text>
+<text x="222" y="1453" class="ink-2" font-size="11.5">Self-driving PiCar-X with Dijkstra routing, OpenCV lane detection and YOLOv10 sign detection.</text>
+<line x1="66" y1="1462" x2="814" y2="1462" class="line"/>
+<text x="66" y="1481" class="ink-1" font-size="12.2" font-weight="500">RISC CPU</text>
+<text x="222" y="1481" class="ink-2" font-size="11.5">32-bit RISC CPU for a Cyclone V FPGA with a Booth multiplier, divider and 27 instructions.</text>
+<line x1="66" y1="1490" x2="814" y2="1490" class="line"/>
+<text x="66" y="1509" class="ink-1" font-size="12.2" font-weight="500">CV Keyboard</text>
+<text x="222" y="1509" class="ink-2" font-size="11.5">Hands-free typing from webcam hand gestures, with predictive text. OpenCV and MediaPipe.</text>
+<line x1="66" y1="1518" x2="814" y2="1518" class="line"/>
+<text x="66" y="1537" class="ink-1" font-size="12.2" font-weight="500">Caption Generator</text>
+<text x="222" y="1537" class="ink-2" font-size="11.5">Upload a video and get styled, editable captions. Next.js, S3 and Amazon Transcribe.</text>
+<line x1="66" y1="1546" x2="814" y2="1546" class="line"/>
+<text x="66" y="1565" class="ink-1" font-size="12.2" font-weight="500">NumerAI Model</text>
+<text x="222" y="1565" class="ink-2" font-size="11.5">LightGBM Numerai model ranked Top 20 in North America over three months (~60% returns).</text>
+</g>
+<text x="44" y="1662" class="raw-1" font-size="30" font-weight="600" letter-spacing="-1.2">Tech Stack</text>
+<text x="44" y="1686" class="raw-3" font-size="14">20+ technologies I work with.</text>
+<g class="rise d3">
+<rect x="44.5" y="1710.5" width="252.33333333333334" height="119" rx="18" class="glass" filter="url(#sh)"/>
+<line x1="62" y1="1711.5" x2="279.33333333333337" y2="1711.5" class="glass-highlight" stroke-linecap="round"/>
+<circle cx="64" cy="1734" r="4" class="cat-language"/>
+<text x="76" y="1738.5" class="ink-1" font-size="13.5" font-weight="600" letter-spacing="-0.2">Languages</text>
+<text x="279.33333333333337" y="1738" class="mono cat-language" font-size="10" font-weight="500" text-anchor="end">01</text>
+<text x="64" y="1763" class="ink-2" font-size="11.5">Python · TypeScript · JavaScript</text>
+<text x="64" y="1781" class="ink-2" font-size="11.5">Rust · C++ · C# · Java · SQL</text>
+<text x="64" y="1799" class="ink-2" font-size="11.5">Swift · Go</text>
+<rect x="313.83333333333337" y="1710.5" width="252.33333333333334" height="119" rx="18" class="glass" filter="url(#sh)"/>
+<line x1="331.33333333333337" y1="1711.5" x2="548.6666666666667" y2="1711.5" class="glass-highlight" stroke-linecap="round"/>
+<circle cx="333.33333333333337" cy="1734" r="4" class="cat-frontend"/>
+<text x="345.33333333333337" y="1738.5" class="ink-1" font-size="13.5" font-weight="600" letter-spacing="-0.2">Frontend</text>
+<text x="548.6666666666667" y="1738" class="mono cat-frontend" font-size="10" font-weight="500" text-anchor="end">02</text>
+<text x="333.33333333333337" y="1763" class="ink-2" font-size="11.5">React · Next.js · Tailwind CSS</text>
+<text x="333.33333333333337" y="1781" class="ink-2" font-size="11.5">Redux · Vite · Playwright</text>
+<rect x="583.1666666666667" y="1710.5" width="252.33333333333334" height="119" rx="18" class="glass" filter="url(#sh)"/>
+<line x1="600.6666666666667" y1="1711.5" x2="818.0000000000001" y2="1711.5" class="glass-highlight" stroke-linecap="round"/>
+<circle cx="602.6666666666667" cy="1734" r="4" class="cat-backend"/>
+<text x="614.6666666666667" y="1738.5" class="ink-1" font-size="13.5" font-weight="600" letter-spacing="-0.2">Backend</text>
+<text x="818.0000000000001" y="1738" class="mono cat-backend" font-size="10" font-weight="500" text-anchor="end">03</text>
+<text x="602.6666666666667" y="1763" class="ink-2" font-size="11.5">FastAPI · Django · Node.js</text>
+<text x="602.6666666666667" y="1781" class="ink-2" font-size="11.5">tRPC · Bun</text>
+<rect x="44.5" y="1846.5" width="252.33333333333334" height="119" rx="18" class="glass" filter="url(#sh)"/>
+<line x1="62" y1="1847.5" x2="279.33333333333337" y2="1847.5" class="glass-highlight" stroke-linecap="round"/>
+<circle cx="64" cy="1870" r="4" class="cat-databases"/>
+<text x="76" y="1874.5" class="ink-1" font-size="13.5" font-weight="600" letter-spacing="-0.2">Databases</text>
+<text x="279.33333333333337" y="1874" class="mono cat-databases" font-size="10" font-weight="500" text-anchor="end">04</text>
+<text x="64" y="1899" class="ink-2" font-size="11.5">PostgreSQL · MongoDB · Supabase</text>
+<text x="64" y="1917" class="ink-2" font-size="11.5">Prisma · SQLite</text>
+<rect x="313.83333333333337" y="1846.5" width="252.33333333333334" height="119" rx="18" class="glass" filter="url(#sh)"/>
+<line x1="331.33333333333337" y1="1847.5" x2="548.6666666666667" y2="1847.5" class="glass-highlight" stroke-linecap="round"/>
+<circle cx="333.33333333333337" cy="1870" r="4" class="cat-agents"/>
+<text x="345.33333333333337" y="1874.5" class="ink-1" font-size="13.5" font-weight="600" letter-spacing="-0.2">Agents &amp; ML</text>
+<text x="548.6666666666667" y="1874" class="mono cat-agents" font-size="10" font-weight="500" text-anchor="end">05</text>
+<text x="333.33333333333337" y="1899" class="ink-2" font-size="11.5">LangGraph · LangChain · MCP</text>
+<text x="333.33333333333337" y="1917" class="ink-2" font-size="11.5">Hugging Face · PyTorch</text>
+<rect x="583.1666666666667" y="1846.5" width="252.33333333333334" height="119" rx="18" class="glass" filter="url(#sh)"/>
+<line x1="600.6666666666667" y1="1847.5" x2="818.0000000000001" y2="1847.5" class="glass-highlight" stroke-linecap="round"/>
+<circle cx="602.6666666666667" cy="1870" r="4" class="cat-infra"/>
+<text x="614.6666666666667" y="1874.5" class="ink-1" font-size="13.5" font-weight="600" letter-spacing="-0.2">Infra</text>
+<text x="818.0000000000001" y="1874" class="mono cat-infra" font-size="10" font-weight="500" text-anchor="end">06</text>
+<text x="602.6666666666667" y="1899" class="ink-2" font-size="11.5">AWS · Azure · Docker</text>
+<text x="602.6666666666667" y="1917" class="ink-2" font-size="11.5">Kubernetes · CI/CD</text>
+</g>
+<text x="44" y="2036" class="raw-1" font-size="30" font-weight="600" letter-spacing="-1.2">Education</text>
+<text x="44" y="2060" class="raw-3" font-size="14">Degree in progress at Queen's.</text>
+<g class="rise d4">
+<rect x="44.5" y="2084.5" width="791" height="300" rx="20" class="glass" filter="url(#sh)"/>
+<line x1="68" y1="2085.5" x2="812" y2="2085.5" class="glass-highlight" stroke-linecap="round"/>
+<text x="68" y="2126" class="ink-1" font-size="30" font-weight="600" letter-spacing="-1">Queen's University</text>
+<text x="68" y="2154" class="ink-1" font-size="14.5" font-weight="500">BASc Computer Engineering</text>
+<text x="812" y="2154" class="ink-3" font-size="12" text-anchor="end">September 2022 to June 2027</text>
+<rect x="68" y="2172" width="744" height="8" rx="4" class="track"/>
+<rect x="68" y="2172" width="669.6" height="8" rx="4" class="accent-fill"/>
+<rect x="736.1" y="2165" width="3" height="22" rx="1.5" class="ink-1"/>
+<text x="68" y="2206" class="ink-3" font-size="10.5" text-anchor="start">Sep 2022</text>
+<text x="277.0421052631579" y="2206" class="ink-3" font-size="10.5" text-anchor="middle">2024</text>
+<text x="433.6736842105263" y="2206" class="ink-3" font-size="10.5" text-anchor="middle">2025</text>
+<text x="590.3052631578947" y="2206" class="ink-3" font-size="10.5" text-anchor="middle">2026</text>
+<text x="812" y="2206" class="ink-3" font-size="10.5" text-anchor="end">June 2027</text>
+<text x="68" y="2230" class="ink-1" font-size="13.5" font-weight="600">90% complete</text>
+<line x1="68" y1="2246" x2="812" y2="2246" class="line"/>
+<text x="68" y="2272" class="ink-1" font-size="12.5" font-weight="600">Coursework</text>
+<text x="516" y="2272" class="ink-1" font-size="12.5" font-weight="600">Honors &amp; awards</text>
+<circle cx="70" cy="2294" r="2.3" class="accent-fill"/>
+<text x="80" y="2298" class="ink-1" font-size="11.5">Data Structures &amp; Algorithms</text>
+<circle cx="282" cy="2294" r="2.3" class="accent-fill"/>
+<text x="292" y="2298" class="ink-1" font-size="11.5">Computer Architecture</text>
+<circle cx="70" cy="2315" r="2.3" class="accent-fill"/>
+<text x="80" y="2319" class="ink-1" font-size="11.5">Operating Systems</text>
+<circle cx="282" cy="2315" r="2.3" class="accent-fill"/>
+<text x="292" y="2319" class="ink-1" font-size="11.5">Object-Oriented Programming</text>
+<circle cx="70" cy="2336" r="2.3" class="accent-fill"/>
+<text x="80" y="2340" class="ink-1" font-size="11.5">Software Development</text>
+<circle cx="282" cy="2336" r="2.3" class="accent-fill"/>
+<text x="292" y="2340" class="ink-1" font-size="11.5">Database Systems</text>
+<circle cx="70" cy="2357" r="2.3" class="accent-fill"/>
+<text x="80" y="2361" class="ink-1" font-size="11.5">Computer Networks</text>
+<text x="516" y="2298" class="ink-2" font-size="11.2">Queen's University Excellence Scholarship</text>
+<text x="516" y="2319" class="ink-2" font-size="11.2">OKBA Excellence Scholarship</text>
+<text x="516" y="2340" class="ink-2" font-size="11.2">Pitch Competition Winner,</text>
+<text x="516" y="2361" class="ink-2" font-size="11.2">QTMA McKinsey Pitch Competition</text>
+</g>
+<text x="44" y="2455" class="raw-1" font-size="30" font-weight="600" letter-spacing="-1.2">Extracurriculars</text>
+<text x="44" y="2479" class="raw-3" font-size="14">Clubs and campus roles.</text>
+<g class="rise d5">
+<rect x="44.5" y="2503.5" width="791" height="203" rx="20" class="glass" filter="url(#sh)"/>
+<line x1="68" y1="2504.5" x2="812" y2="2504.5" class="glass-highlight" stroke-linecap="round"/>
+<text x="68" y="2539" class="ink-1" font-size="15" font-weight="600" letter-spacing="-0.3">QTMA</text>
+<text x="68" y="2557" class="mono ink-3" font-size="10.5">Mar 2024 — May 2026</text>
+<text x="252" y="2539" class="ink-1" font-size="13.5" font-weight="500">Director of Developers, Senior Software Developer</text>
+<text x="252" y="2558" class="ink-2" font-size="12.5">Led technical execution across 4 teams, mentoring 10+ engineers and architecture decisions.</text>
+<text x="252" y="2575" class="ink-2" font-size="12.5">Standardized debugging, review, and delivery practices across teams.</text>
+<line x1="68" y1="2588" x2="812" y2="2588" class="line"/>
+<text x="68" y="2607" class="ink-1" font-size="15" font-weight="600" letter-spacing="-0.3">QMIND</text>
+<text x="68" y="2625" class="mono ink-3" font-size="10.5">2023 — 2024</text>
+<text x="252" y="2607" class="ink-1" font-size="13.5" font-weight="500">Product Team</text>
+<text x="252" y="2626" class="ink-2" font-size="12.5">Engineered the QMIND.ca website with a Next.js frontend, Supabase backend and JWT auth.</text>
+<line x1="68" y1="2638" x2="812" y2="2638" class="line"/>
+<text x="68" y="2657" class="ink-1" font-size="15" font-weight="600" letter-spacing="-0.3">iCons</text>
+<text x="68" y="2675" class="mono ink-3" font-size="10.5">2023 — 2025</text>
+<text x="252" y="2657" class="ink-1" font-size="13.5" font-weight="500">iCon</text>
+<text x="252" y="2676" class="ink-2" font-size="12.5">Kept the ILC open after hours, promoted a positive study atmosphere and supported undergrads.</text>
+</g>
+<text x="44" y="2777" class="raw-1" font-size="30" font-weight="600" letter-spacing="-1.2">Current Focus</text>
+<text x="44" y="2801" class="raw-3" font-size="14">What I'm building, reading, and training for right now.</text>
+<g class="rise d6">
+<rect x="44.5" y="2825.5" width="791" height="409" rx="20" class="glass" filter="url(#sh)"/>
+<line x1="66" y1="2826.5" x2="814" y2="2826.5" class="glass-highlight" stroke-linecap="round"/>
+<line x1="44" y1="3029" x2="836" y2="3029" class="line"/>
+<line x1="44" y1="3189" x2="836" y2="3189" class="line"/>
+<line x1="440" y1="2825" x2="440" y2="3189" class="line"/>
+<text x="66" y="2853" class="ink-1" font-size="13" font-weight="600">Building</text>
+<text x="66" y="2877" class="ink-1" font-size="12.3" font-weight="500">Tokamak</text>
+<text x="66" y="2893" class="ink-2" font-size="11.2">Native macOS menu bar app showing remaining limits</text>
+<text x="66" y="2907" class="mono ink-3" font-size="9.5">Swift · SwiftUI · macOS</text>
+<text x="66" y="2925" class="ink-1" font-size="12.3" font-weight="500">Duet</text>
+<text x="66" y="2941" class="ink-2" font-size="11.2">v0.2 of the CRDT coding agent: file editing &amp; receipts</text>
+<text x="66" y="2955" class="mono ink-3" font-size="9.5">TypeScript · Yjs · CRDT</text>
+<text x="66" y="2973" class="ink-1" font-size="12.3" font-weight="500">Offbeat</text>
+<text x="66" y="2989" class="ink-2" font-size="11.2">Native SwiftUI app with sleep, recovery &amp; strain rings</text>
+<text x="66" y="3003" class="mono ink-3" font-size="9.5">Python · Swift · SQLite</text>
+<text x="462" y="2853" class="ink-1" font-size="13" font-weight="600">Reading</text>
+<text x="462" y="2887" class="ink-1" font-size="12.3" font-weight="500">Atomic Habits</text>
+<text x="814" y="2887" class="mono ink-3" font-size="10" text-anchor="end">50%</text>
+<text x="462" y="2902" class="ink-3" font-size="10.8">James Clear</text>
+<rect x="462" y="2911" width="352" height="5" rx="2.5" class="track"/>
+<rect x="462" y="2911" width="176" height="5" rx="2.5" class="accent-fill"/>
+<text x="462" y="2941" class="ink-1" font-size="12.3" font-weight="500">Principles of Building AI Agents</text>
+<text x="814" y="2941" class="mono ink-3" font-size="10" text-anchor="end">40%</text>
+<text x="462" y="2956" class="ink-3" font-size="10.8">Sam Bhagwat</text>
+<rect x="462" y="2965" width="352" height="5" rx="2.5" class="track"/>
+<rect x="462" y="2965" width="140.8" height="5" rx="2.5" class="accent-fill"/>
+<text x="66" y="3057" class="ink-1" font-size="13" font-weight="600">Training</text>
+<text x="66" y="3079" class="ink-3" font-size="10.5">Current Split</text>
+<text x="418" y="3079" class="ink-1" font-size="11" text-anchor="end">Upper, Lower, Chest/Back,</text>
+<text x="418" y="3093" class="ink-1" font-size="11" text-anchor="end">Shoulders/Arms, Lower, Upper, Rest</text>
+<text x="66" y="3115" class="ink-3" font-size="10.5">Focus</text>
+<text x="418" y="3115" class="ink-1" font-size="11" text-anchor="end">Progressive Overload</text>
+<text x="66" y="3137" class="ink-3" font-size="10.5">Goal</text>
+<text x="418" y="3137" class="ink-1" font-size="11" text-anchor="end">Muscle Definition</text>
+<text x="66" y="3159" class="ink-3" font-size="10.5">Favourite Exercise</text>
+<text x="418" y="3159" class="ink-1" font-size="11" text-anchor="end">Dumbbell Incline Bench Press</text>
+<text x="462" y="3057" class="ink-1" font-size="13" font-weight="600">On repeat</text>
+<text x="462" y="3089" class="ink-1" font-size="12.3" font-weight="500">crushing</text>
+<text x="462" y="3105" class="ink-3" font-size="10.8">Sombr</text>
+<text x="462" y="3135" class="ink-1" font-size="12.3" font-weight="500">Crazy</text>
+<text x="462" y="3151" class="ink-3" font-size="10.8">BUNT. and Myles Lloyd</text>
+<path d="M814 3087 l6 -6 M815.5 3081 H820 v4.5" class="arrow"/>
+<path d="M814 3133 l6 -6 M815.5 3127 H820 v4.5" class="arrow"/>
+<text x="66" y="3217" class="ink-1" font-size="11.5" font-weight="500">Also on my mind:</text>
+<text x="168" y="3217" class="ink-2" font-size="11.5">Diving into Quantt · Finding new spots in Toronto · Experimenting with AI/ML tools · Building AI agents</text>
+</g>
+<text x="44" y="3305" class="raw-1" font-size="30" font-weight="600" letter-spacing="-1.2">Hobbies</text>
+<text x="44" y="3329" class="raw-3" font-size="14">Off the clock.</text>
+<rect x="44.5" y="3353.5" width="791" height="111" rx="20" class="glass" filter="url(#sh)"/>
+<line x1="66" y1="3354.5" x2="814" y2="3354.5" class="glass-highlight" stroke-linecap="round"/>
+<rect x="66" y="3373" width="66.8" height="24" rx="12" class="chip"/>
+<text x="99.4" y="3389" class="ink-1" font-size="11.2" font-weight="500" text-anchor="middle">Football</text>
+<rect x="140.8" y="3373" width="55.599999999999994" height="24" rx="12" class="chip"/>
+<text x="168.60000000000002" y="3389" class="ink-1" font-size="11.2" font-weight="500" text-anchor="middle">Hockey</text>
+<rect x="204.4" y="3373" width="61.199999999999996" height="24" rx="12" class="chip"/>
+<text x="235" y="3389" class="ink-1" font-size="11.2" font-weight="500" text-anchor="middle">Skating</text>
+<rect x="273.6" y="3373" width="106" height="24" rx="12" class="chip"/>
+<text x="326.6" y="3389" class="ink-1" font-size="11.2" font-weight="500" text-anchor="middle">Shoe Collection</text>
+<rect x="387.6" y="3373" width="139.6" height="24" rx="12" class="chip"/>
+<text x="457.40000000000003" y="3389" class="ink-1" font-size="11.2" font-weight="500" text-anchor="middle">Fitness &amp; working out</text>
+<rect x="535.2" y="3373" width="55.599999999999994" height="24" rx="12" class="chip"/>
+<text x="563" y="3389" class="ink-1" font-size="11.2" font-weight="500" text-anchor="middle">Hiking</text>
+<text x="66" y="3423" class="ink-1" font-size="11.8" font-weight="600">Also into:</text>
+<text x="128" y="3423" class="ink-2" font-size="11.8">Running · Piano · Gundam builds · Markets · Pickleball · Volleyball · Poker · Hackathons</text>
+<text x="128" y="3441" class="ink-2" font-size="11.8">Competitive programming (peak top 50 in NeetCode Versus) · Brawl Stars (top 100 in Canada)</text>
+<line x1="44" y1="3499" x2="836" y2="3499" class="hair"/>
+<text x="44" y="3525" class="raw-3" font-size="12">© 2026 Kayne Lee</text>
+<text x="836" y="3525" class="mono raw-2" font-size="11.5" text-anchor="end">kayneleev2.vercel.app</text>
   </g>
-
-  <!-- Section 2: Projects -->
-  <g class="rise d2">
-    <text x="0" y="416" class="ink-1" font-size="26" font-weight="400" letter-spacing="-0.8">Projects</text>
-    <text x="0" y="439" class="ink-3" font-size="13.5">Things I've built and shipped.</text>
-
-    <!-- Card 1: Offbeat -->
-    <rect x="0.5" y="458.5" width="431" height="127" rx="14" class="surface line"/>
-    <text x="22" y="487" class="ink-1" font-size="15" font-weight="500" letter-spacing="-0.2">Offbeat</text>
-    <rect x="372" y="472" width="40" height="20" rx="10" class="surface-2"/>
-    <text x="392" y="485.5" text-anchor="middle" class="mono ink-2" font-size="10">Live</text>
-    <text x="22" y="509" class="ink-2" font-size="12.5">Local-first WHOOP 5.0 / MG companion over BLE.</text>
-    <text x="22" y="527" class="ink-2" font-size="12.5">On-device sleep/HRV ML, SQLite &amp; MCP server.</text>
-    <text x="22" y="551" class="mono ink-3" font-size="10.5">Python · BLE · SQLite · React · MCP · PyTorch</text>
-    <text x="22" y="571" class="ink-1" font-size="11.5" font-weight="500">getoffbeat.vercel.app</text>
-    <path d="M150 570 L156 564 M151.5 564 H156 V568.5" class="arrow-ink" stroke-width="1.3"/>
-
-    <!-- Card 2: Creator Circle -->
-    <rect x="448.5" y="458.5" width="431" height="127" rx="14" class="surface line"/>
-    <text x="470" y="487" class="ink-1" font-size="15" font-weight="500" letter-spacing="-0.2">Creator Circle</text>
-    <rect x="820" y="472" width="40" height="20" rx="10" class="surface-2"/>
-    <text x="840" y="485.5" text-anchor="middle" class="mono ink-2" font-size="10">Live</text>
-    <text x="470" y="509" class="ink-2" font-size="12.5">Creators-only platform finding local UGC brands,</text>
-    <text x="470" y="527" class="ink-2" font-size="12.5">warm TikTok intros &amp; 7 OpenCode pitch agents.</text>
-    <text x="470" y="551" class="mono ink-3" font-size="10.5">Next.js 15 · tRPC · Prisma · Bun · OpenCode</text>
-    <text x="470" y="571" class="ink-1" font-size="11.5" font-weight="500">creatorcircle.space</text>
-    <path d="M582 570 L588 564 M583.5 564 H588 V568.5" class="arrow-ink" stroke-width="1.3"/>
-
-    <!-- Card 3: NumerAI Model -->
-    <rect x="0.5" y="602.5" width="431" height="127" rx="14" class="surface line"/>
-    <text x="22" y="631" class="ink-1" font-size="15" font-weight="500" letter-spacing="-0.2">NumerAI Model</text>
-    <rect x="342" y="616" width="70" height="20" rx="10" class="surface-2"/>
-    <text x="377" y="629.5" text-anchor="middle" class="mono ink-2" font-size="10">Top 20 NA</text>
-    <text x="22" y="653" class="ink-2" font-size="12.5">Ranked Top 20 in North America over 3 months</text>
-    <text x="22" y="671" class="ink-2" font-size="12.5">(~60% returns) with era-based LightGBM validation.</text>
-    <text x="22" y="695" class="mono ink-3" font-size="10.5">Python · LightGBM · scikit-learn · NumerAI</text>
-    <text x="22" y="715" class="ink-1" font-size="11.5" font-weight="500">github.com/kayne-lee/numerAIModel</text>
-    <path d="M233 714 L239 708 M234.5 708 H239 V712.5" class="arrow-ink" stroke-width="1.3"/>
-
-    <!-- Card 4: Nucleus -->
-    <rect x="448.5" y="602.5" width="431" height="127" rx="14" class="surface line"/>
-    <text x="470" y="631" class="ink-1" font-size="15" font-weight="500" letter-spacing="-0.2">Nucleus</text>
-    <rect x="782" y="616" width="78" height="20" rx="10" class="surface-2"/>
-    <text x="821" y="629.5" text-anchor="middle" class="mono ink-2" font-size="10">QTMA Winner</text>
-    <text x="470" y="653" class="ink-2" font-size="12.5">QTMA McKinsey Pitch winner. Student productivity</text>
-    <text x="470" y="671" class="ink-2" font-size="12.5">hub with syllabus parsing &amp; grade tracking.</text>
-    <text x="470" y="695" class="mono ink-3" font-size="10.5">React · Spring Boot · PostgreSQL · Docker</text>
-    <text x="470" y="715" class="ink-1" font-size="11.5" font-weight="500">github.com/kayne-lee/nucleusapp</text>
-    <path d="M668 714 L674 708 M669.5 708 H674 V712.5" class="arrow-ink" stroke-width="1.3"/>
-  </g>
-
-  <!-- Section 3: Tech Stack -->
-  <g class="rise d3">
-    <text x="0" y="792" class="ink-1" font-size="26" font-weight="400" letter-spacing="-0.8">Tech stack</text>
-    <text x="0" y="815" class="ink-3" font-size="13.5">20+ technologies I work with.</text>
-
-    <!-- Row 1 -->
-    <line x1="0" y1="836" x2="280" y2="836" class="line"/>
-    <text x="0" y="858" class="ink-1" font-size="14" font-weight="500" letter-spacing="-0.15">Languages</text>
-    <text x="0" y="879" class="ink-2" font-size="12.5">Python · TypeScript · JavaScript</text>
-    <text x="0" y="897" class="ink-2" font-size="12.5">Rust · C++ · C# · Java · SQL</text>
-
-    <line x1="300" y1="836" x2="580" y2="836" class="line"/>
-    <text x="300" y="858" class="ink-1" font-size="14" font-weight="500" letter-spacing="-0.15">Frontend</text>
-    <text x="300" y="879" class="ink-2" font-size="12.5">React · Next.js · Tailwind CSS</text>
-    <text x="300" y="897" class="ink-2" font-size="12.5">Redux · Vite</text>
-
-    <line x1="600" y1="836" x2="880" y2="836" class="line"/>
-    <text x="600" y="858" class="ink-1" font-size="14" font-weight="500" letter-spacing="-0.15">Backend</text>
-    <text x="600" y="879" class="ink-2" font-size="12.5">FastAPI · Django · Node.js</text>
-    <text x="600" y="897" class="ink-2" font-size="12.5">tRPC · Bun</text>
-
-    <!-- Row 2 -->
-    <line x1="0" y1="920" x2="280" y2="920" class="line"/>
-    <text x="0" y="942" class="ink-1" font-size="14" font-weight="500" letter-spacing="-0.15">Databases</text>
-    <text x="0" y="963" class="ink-2" font-size="12.5">PostgreSQL · MongoDB · Supabase</text>
-    <text x="0" y="981" class="ink-2" font-size="12.5">Prisma · SQLite</text>
-
-    <line x1="300" y1="920" x2="580" y2="920" class="line"/>
-    <text x="300" y="942" class="ink-1" font-size="14" font-weight="500" letter-spacing="-0.15">Agents &amp; ML</text>
-    <text x="300" y="963" class="ink-2" font-size="12.5">LangGraph · LangChain · MCP</text>
-    <text x="300" y="981" class="ink-2" font-size="12.5">Hugging Face · PyTorch</text>
-
-    <line x1="600" y1="920" x2="880" y2="920" class="line"/>
-    <text x="600" y="942" class="ink-1" font-size="14" font-weight="500" letter-spacing="-0.15">Infra</text>
-    <text x="600" y="963" class="ink-2" font-size="12.5">AWS · Azure · Docker</text>
-    <text x="600" y="981" class="ink-2" font-size="12.5">Kubernetes · CI/CD</text>
-  </g>
-
-  <!-- Section 4: Education & Leadership -->
-  <g class="rise d4">
-    <line x1="0" y1="1018" x2="880" y2="1018" class="line"/>
-
-    <!-- Left: Degree + Progress Meter -->
-    <text x="0" y="1046" class="ink-1" font-size="15" font-weight="500" letter-spacing="-0.2">BASc Computer Engineering</text>
-    <text x="0" y="1066" class="ink-2" font-size="13">Queen's University</text>
-    <text x="424" y="1066" text-anchor="end" class="mono ink-3" font-size="11">Sep 2022 – Jun 2027</text>
-
-    <rect x="0" y="1079" width="424" height="6" rx="3" class="surface-2"/>
-    <rect x="0" y="1079" width="382" height="6" rx="3" class="ink-1"/>
-    <text x="0" y="1101" class="mono ink-3" font-size="10.5">90% complete</text>
-
-    <!-- Right: Leadership & Honors -->
-    <text x="456" y="1046" class="ink-1" font-size="15" font-weight="500" letter-spacing="-0.2">Leadership &amp; Honors</text>
-    <text x="456" y="1068" class="ink-2" font-size="12.5">Director of Developers, QTMA · 4 teams, 10+ engineers</text>
-    <text x="456" y="1088" class="ink-2" font-size="12.5">QTMA McKinsey Pitch Winner · Queen's Excellence Scholar</text>
-
-    <!-- Footer Bar -->
-    <line x1="0" y1="1120" x2="880" y2="1120" class="line"/>
-    <text x="0" y="1142" class="ink-3" font-size="11.5">off the clock: hockey · running · piano · Gundam builds · sneakers · markets</text>
-    <text x="880" y="1142" text-anchor="end" class="mono ink-2" font-size="11.5">kayneleev2.vercel.app</text>
-  </g>
+  <rect x="0.5" y="0.5" width="879" height="3568" rx="25.5" class="canvas-line"/>
 </svg>

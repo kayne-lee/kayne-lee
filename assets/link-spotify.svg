@@ -1,0 +1,143 @@
+<svg viewBox="0 0 432 48" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','SF Pro Display','Helvetica Neue',sans-serif">
+  <style>
+    :root {
+      color-scheme: light;
+      --wall-1: #2a3c48;
+      --wall-2: #364955;
+      --wall-3: #4b4f4d;
+      --wall-4: #5e574b;
+      --glass: rgba(255,255,255,0.6);
+      --glass-strong: rgba(255,255,255,0.74);
+      --glass-border: rgba(255,255,255,0.68);
+      --glass-highlight: rgba(255,255,255,0.5);
+      --ink-1: #151a23;
+      --ink-2: #28303a;
+      --ink-3: #363f49;
+      --raw-1: #ffffff;
+      --raw-2: rgba(255,255,255,0.86);
+      --raw-3: rgba(255,255,255,0.64);
+      --accent: #006ce0;
+      --accent-text: #003d80;
+      --accent-on: #ffffff;
+      --chip: rgba(21,26,35,0.08);
+      --line-soft: rgba(21,26,35,0.12);
+      --hair: rgba(255,255,255,0.2);
+      --track: rgba(21,26,35,0.12);
+      --canvas-line: rgba(255,255,255,0.24);
+      --cat-language: #0059b8;
+      --cat-frontend: #0e7c71;
+      --cat-backend: #521dcd;
+      --cat-databases: #a55109;
+      --cat-agents: #a51da5;
+      --cat-infra: #19764a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --wall-1: #0d171f;
+        --wall-2: #14212a;
+        --wall-3: #20231f;
+        --wall-4: #2b271f;
+        --glass: rgba(22,28,36,0.58);
+        --glass-strong: rgba(25,32,42,0.74);
+        --glass-border: rgba(255,255,255,0.14);
+        --glass-highlight: rgba(255,255,255,0.08);
+        --ink-1: #f5f5f7;
+        --ink-2: #a1a1aa;
+        --ink-3: #8f8f99;
+        --raw-1: #ffffff;
+        --raw-2: rgba(255,255,255,0.86);
+        --raw-3: rgba(255,255,255,0.62);
+        --accent: #006ce0;
+        --accent-text: #66b0ff;
+        --accent-on: #ffffff;
+        --chip: rgba(255,255,255,0.1);
+        --line-soft: rgba(255,255,255,0.12);
+        --hair: rgba(255,255,255,0.14);
+        --track: rgba(255,255,255,0.12);
+        --canvas-line: rgba(255,255,255,0.16);
+        --cat-language: #66b0ff;
+        --cat-frontend: #3cddcd;
+        --cat-backend: #b394f9;
+        --cat-databases: #faa94c;
+        --cat-agents: #f075f0;
+        --cat-infra: #47d191;
+      }
+    }
+    .w1 { stop-color: var(--wall-1); }
+    .w2 { stop-color: var(--wall-2); }
+    .w3 { stop-color: var(--wall-3); }
+    .w4 { stop-color: var(--wall-4); }
+    .raw-1 { fill: var(--raw-1); }
+    .raw-2 { fill: var(--raw-2); }
+    .raw-3 { fill: var(--raw-3); }
+    .ink-1 { fill: var(--ink-1); }
+    .ink-2 { fill: var(--ink-2); }
+    .ink-3 { fill: var(--ink-3); }
+    .accent-text { fill: var(--accent-text); }
+    .accent-fill { fill: var(--accent); }
+    .accent-on { fill: var(--accent-on); }
+    .glass { fill: var(--glass); stroke: var(--glass-border); stroke-width: 1; }
+    .glass-strong { fill: var(--glass-strong); stroke: var(--glass-border); stroke-width: 1; }
+    .chip { fill: var(--chip); }
+    .hair { stroke: var(--hair); stroke-width: 1; }
+    .line { stroke: var(--line-soft); stroke-width: 1; }
+    .track { fill: var(--track); }
+    .glass-highlight { stroke: var(--glass-highlight); stroke-width: 1; }
+    .canvas-line { stroke: var(--canvas-line); stroke-width: 1; }
+    .arrow { stroke: var(--ink-3); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .arrow-accent { stroke: var(--accent-text); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .arrow-raw { stroke: var(--raw-2); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .mono { font-family: ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace; }
+    .cat-language { fill: var(--cat-language); }
+    .cat-frontend { fill: var(--cat-frontend); }
+    .cat-backend { fill: var(--cat-backend); }
+    .cat-databases { fill: var(--cat-databases); }
+    .cat-agents { fill: var(--cat-agents); }
+    .cat-infra { fill: var(--cat-infra); }
+    .rise {
+      opacity: 0;
+      transform: translateY(10px);
+      animation: rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .d1 { animation-delay: 0.05s; }
+    .d2 { animation-delay: 0.14s; }
+    .d3 { animation-delay: 0.23s; }
+    .d4 { animation-delay: 0.32s; }
+    .d5 { animation-delay: 0.41s; }
+    .d6 { animation-delay: 0.5s; }
+    @keyframes rise { to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      .rise { animation: none; opacity: 1; transform: none; }
+    }
+  </style>
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0.25" y2="1">
+        <stop offset="0" class="w1"/>
+        <stop offset="0.55" class="w2"/>
+        <stop offset="0.84" class="w3"/>
+        <stop offset="1" class="w4"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="0.82" cy="0.08" r="0.75">
+        <stop offset="0" stop-color="#bcd9e8" stop-opacity="0.22"/>
+        <stop offset="1" stop-color="#bcd9e8" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="noise" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#061018" flood-opacity="0.38"/>
+      </filter>
+      <clipPath id="canvas"><rect width="432" height="48" rx="26"/></clipPath>
+    </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="432" height="48" fill="url(#bg)"/>
+    <rect width="432" height="48" filter="url(#noise)" opacity="0.07"/>
+    <rect width="432" height="48" class="glass"/>
+    <line x1="12" y1="1" x2="420" y2="1" class="glass-highlight" stroke-linecap="round"/>
+    <text x="16" y="29" font-size="13" class="mono"><tspan class="ink-3">spotify.com/user/</tspan><tspan class="ink-1">kaynelee9621</tspan></text>
+    <path d="M404 28.5 L413 19.5 M406 19.5 H413 V26.5" class="arrow"/>
+  </g>
+  <rect x="0.5" y="0.5" width="431" height="47" rx="11.5" class="canvas-line"/>
+</svg>
